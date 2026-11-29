@@ -1,0 +1,201 @@
+filename,page_group_id,capture_codes,suggested_defects,width,height,source,split,annotator_id,ann_label,ann_defects,uncertain
+d01_cln.jpg,LOCAL_D01,cln,none,3072,4096,local_phone,test,hassan,Acceptable,none,False
+d01_cln_blr.jpg,LOCAL_D01,cln_blr,blur,3072,4096,local_phone,test,hassan,Retake required,blur,False
+d01_crs.jpg,LOCAL_D01,crs,none,3072,4096,local_phone,test,hassan,Acceptable,crease,False
+d01_crs_blr.jpg,LOCAL_D01,crs_blr,blur,3072,4096,local_phone,test,hassan,Retake required,"blur,crease",False
+d01_fls.jpg,LOCAL_D01,fls,glare,3072,4096,local_phone,test,hassan,Acceptable,glare,False
+d01_shd.jpg,LOCAL_D01,shd,shadow,3072,4096,local_phone,test,hassan,Acceptable,shadow,False
+d01_shd_blr.jpg,LOCAL_D01,shd_blr,"shadow,blur",3072,4096,local_phone,test,hassan,Retake required,"blur,shadow",False
+d01_tlt.jpg,LOCAL_D01,tlt,perspective,3072,4096,local_phone,test,hassan,Acceptable,perspective,False
+d01_tlt_blr.jpg,LOCAL_D01,tlt_blr,"perspective,blur",3072,4096,local_phone,test,hassan,Retake required,"blur,perspective",False
+d01_top.jpg,LOCAL_D01,top,glare,3072,4096,local_phone,test,hassan,Acceptable,glare,False
+d02_cln.jpg,LOCAL_D02,cln,none,3072,4096,local_phone,test,hassan,Acceptable,none,False
+d02_cln_blr.jpg,LOCAL_D02,cln_blr,blur,3072,4096,local_phone,test,hassan,Retake required,blur,False
+d02_crs.jpg,LOCAL_D02,crs,none,3072,4096,local_phone,test,hassan,Acceptable,crease,False
+d02_crs_blr.jpg,LOCAL_D02,crs_blr,blur,3072,4096,local_phone,test,hassan,Retake required,"blur,crease",False
+d02_fls.jpg,LOCAL_D02,fls,glare,3072,4096,local_phone,test,hassan,Acceptable,glare,False
+d02_shd.jpg,LOCAL_D02,shd,shadow,3072,4096,local_phone,test,hassan,Acceptable,shadow,False
+d02_shd_blr.jpg,LOCAL_D02,shd_blr,"shadow,blur",3072,4096,local_phone,test,hassan,Retake required,"blur,shadow",False
+d02_tlt.jpg,LOCAL_D02,tlt,perspective,3072,4096,local_phone,test,hassan,Acceptable,perspective,False
+d02_tlt_blr.jpg,LOCAL_D02,tlt_blr,"perspective,blur",3072,4096,local_phone,test,hassan,Retake required,"blur,perspective",False
+d02_top.jpg,LOCAL_D02,top,glare,3072,4096,local_phone,test,hassan,Acceptable,glare,False
+d03_cln.jpg,LOCAL_D03,cln,none,3072,4096,local_phone,train,hassan,Acceptable,none,False
+d03_cln_blr.jpg,LOCAL_D03,cln_blr,blur,3072,4096,local_phone,train,hassan,Retake required,blur,False
+d03_crs.jpg,LOCAL_D03,crs,none,3072,4096,local_phone,train,hassan,Acceptable,crease,False
+d03_crs_blr.jpg,LOCAL_D03,crs_blr,blur,3072,4096,local_phone,train,hassan,Retake required,"blur,crease",False
+d03_fls.jpg,LOCAL_D03,fls,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d03_shd.jpg,LOCAL_D03,shd,shadow,3072,4096,local_phone,train,hassan,Acceptable,shadow,False
+d03_shd_blr.jpg,LOCAL_D03,shd_blr,"shadow,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,shadow",False
+d03_tlt.jpg,LOCAL_D03,tlt,perspective,3072,4096,local_phone,train,hassan,Acceptable,perspective,False
+d03_tlt_blr.jpg,LOCAL_D03,tlt_blr,"perspective,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,perspective",False
+d03_top.jpg,LOCAL_D03,top,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d04_cln.jpg,LOCAL_D04,cln,none,3072,4096,local_phone,val,hassan,Acceptable,none,False
+d04_cln_blr.jpg,LOCAL_D04,cln_blr,blur,3072,4096,local_phone,val,hassan,Retake required,blur,False
+d04_crs.jpg,LOCAL_D04,crs,none,3072,4096,local_phone,val,hassan,Acceptable,crease,False
+d04_crs_blr.jpg,LOCAL_D04,crs_blr,blur,3072,4096,local_phone,val,hassan,Retake required,"blur,crease",False
+d04_fls.jpg,LOCAL_D04,fls,glare,3072,4096,local_phone,val,hassan,Acceptable,glare,False
+d04_shd.jpg,LOCAL_D04,shd,shadow,3072,4096,local_phone,val,hassan,Acceptable,shadow,False
+d04_shd_blr.jpg,LOCAL_D04,shd_blr,"shadow,blur",3072,4096,local_phone,val,hassan,Retake required,"blur,shadow",False
+d04_tlt.jpg,LOCAL_D04,tlt,perspective,3072,4096,local_phone,val,hassan,Acceptable,perspective,False
+d04_tlt_blr.jpg,LOCAL_D04,tlt_blr,"perspective,blur",3072,4096,local_phone,val,hassan,Retake required,"blur,perspective",False
+d04_top.jpg,LOCAL_D04,top,glare,3072,4096,local_phone,val,hassan,Acceptable,glare,False
+d05_cln.jpg,LOCAL_D05,cln,none,3072,4096,local_phone,train,hassan,Acceptable,none,False
+d05_cln_blr.jpg,LOCAL_D05,cln_blr,blur,3072,4096,local_phone,train,hassan,Retake required,blur,False
+d05_crs.jpg,LOCAL_D05,crs,none,3072,4096,local_phone,train,hassan,Acceptable,crease,False
+d05_crs_blr.jpg,LOCAL_D05,crs_blr,blur,3072,4096,local_phone,train,hassan,Retake required,"blur,crease",False
+d05_fls.jpg,LOCAL_D05,fls,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d05_shd.jpg,LOCAL_D05,shd,shadow,3072,4096,local_phone,train,hassan,Acceptable,shadow,False
+d05_shd_blr.jpg,LOCAL_D05,shd_blr,"shadow,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,shadow",False
+d05_tlt.jpg,LOCAL_D05,tlt,perspective,3072,4096,local_phone,train,hassan,Acceptable,perspective,False
+d05_tlt_blr.jpg,LOCAL_D05,tlt_blr,"perspective,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,perspective",False
+d05_top.jpg,LOCAL_D05,top,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d06_cln.jpg,LOCAL_D06,cln,none,3072,4096,local_phone,val,hassan,Acceptable,none,False
+d06_cln_blr.jpg,LOCAL_D06,cln_blr,blur,3072,4096,local_phone,val,hassan,Retake required,blur,False
+d06_crs.jpg,LOCAL_D06,crs,none,3072,4096,local_phone,val,hassan,Acceptable,crease,False
+d06_crs_blr.jpg,LOCAL_D06,crs_blr,blur,3072,4096,local_phone,val,hassan,Retake required,"blur,crease",False
+d06_fls.jpg,LOCAL_D06,fls,glare,3072,4096,local_phone,val,hassan,Acceptable,glare,False
+d06_shd.jpg,LOCAL_D06,shd,shadow,3072,4096,local_phone,val,hassan,Acceptable,shadow,False
+d06_shd_blr.jpg,LOCAL_D06,shd_blr,"shadow,blur",3072,4096,local_phone,val,hassan,Retake required,"blur,shadow",False
+d06_tlt.jpg,LOCAL_D06,tlt,perspective,3072,4096,local_phone,val,hassan,Acceptable,perspective,False
+d06_tlt_blr.jpg,LOCAL_D06,tlt_blr,"perspective,blur",3072,4096,local_phone,val,hassan,Retake required,"blur,perspective",False
+d06_top.jpg,LOCAL_D06,top,glare,3072,4096,local_phone,val,hassan,Acceptable,glare,False
+d07_cln.jpg,LOCAL_D07,cln,none,3072,4096,local_phone,train,hassan,Acceptable,none,False
+d07_cln_blr.jpg,LOCAL_D07,cln_blr,blur,3072,4096,local_phone,train,hassan,Retake required,blur,False
+d07_crs.jpg,LOCAL_D07,crs,none,3072,4096,local_phone,train,hassan,Acceptable,crease,False
+d07_crs_blr.jpg,LOCAL_D07,crs_blr,blur,3072,4096,local_phone,train,hassan,Retake required,"blur,crease",False
+d07_fls.jpg,LOCAL_D07,fls,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d07_shd.jpg,LOCAL_D07,shd,shadow,3072,4096,local_phone,train,hassan,Acceptable,shadow,False
+d07_shd_blr.jpg,LOCAL_D07,shd_blr,"shadow,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,shadow",False
+d07_tlt.jpg,LOCAL_D07,tlt,perspective,3072,4096,local_phone,train,hassan,Acceptable,perspective,False
+d07_tlt_blr.jpg,LOCAL_D07,tlt_blr,"perspective,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,perspective",False
+d07_top.jpg,LOCAL_D07,top,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d08_cln.jpg,LOCAL_D08,cln,none,3072,4096,local_phone,train,hassan,Acceptable,none,False
+d08_cln_blr.jpg,LOCAL_D08,cln_blr,blur,3072,4096,local_phone,train,hassan,Retake required,blur,False
+d08_crs.jpg,LOCAL_D08,crs,none,3072,4096,local_phone,train,hassan,Acceptable,crease,False
+d08_crs_blr.jpg,LOCAL_D08,crs_blr,blur,3072,4096,local_phone,train,hassan,Retake required,"blur,crease",False
+d08_fls.jpg,LOCAL_D08,fls,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d08_shd.jpg,LOCAL_D08,shd,shadow,3072,4096,local_phone,train,hassan,Acceptable,shadow,False
+d08_shd_blr.jpg,LOCAL_D08,shd_blr,"shadow,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,shadow",False
+d08_tlt.jpg,LOCAL_D08,tlt,perspective,3072,4096,local_phone,train,hassan,Acceptable,perspective,False
+d08_tlt_blr.jpg,LOCAL_D08,tlt_blr,"perspective,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,perspective",False
+d08_top.jpg,LOCAL_D08,top,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d09_cln.jpg,LOCAL_D09,cln,none,3072,4096,local_phone,val,hassan,Acceptable,none,False
+d09_cln_blr.jpg,LOCAL_D09,cln_blr,blur,3072,4096,local_phone,val,hassan,Retake required,blur,False
+d09_crs.jpg,LOCAL_D09,crs,none,3072,4096,local_phone,val,hassan,Acceptable,crease,False
+d09_crs_blr.jpg,LOCAL_D09,crs_blr,blur,3072,4096,local_phone,val,hassan,Retake required,"blur,crease",False
+d09_fls.jpg,LOCAL_D09,fls,glare,3072,4096,local_phone,val,hassan,Acceptable,glare,False
+d09_shd.jpg,LOCAL_D09,shd,shadow,3072,4096,local_phone,val,hassan,Acceptable,shadow,False
+d09_shd_blr.jpg,LOCAL_D09,shd_blr,"shadow,blur",3072,4096,local_phone,val,hassan,Retake required,"blur,shadow",False
+d09_tlt.jpg,LOCAL_D09,tlt,perspective,3072,4096,local_phone,val,hassan,Acceptable,perspective,False
+d09_tlt_blr.jpg,LOCAL_D09,tlt_blr,"perspective,blur",3072,4096,local_phone,val,hassan,Retake required,"blur,perspective",False
+d09_top.jpg,LOCAL_D09,top,glare,3072,4096,local_phone,val,hassan,Acceptable,glare,False
+d10_cln.jpg,LOCAL_D10,cln,none,3072,4096,local_phone,train,hassan,Acceptable,none,False
+d10_cln_blr.jpg,LOCAL_D10,cln_blr,blur,3072,4096,local_phone,train,hassan,Retake required,blur,False
+d10_crs.jpg,LOCAL_D10,crs,none,3072,4096,local_phone,train,hassan,Acceptable,crease,False
+d10_crs_blr.jpg,LOCAL_D10,crs_blr,blur,3072,4096,local_phone,train,hassan,Retake required,"blur,crease",False
+d10_fls.jpg,LOCAL_D10,fls,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d10_shd.jpg,LOCAL_D10,shd,shadow,3072,4096,local_phone,train,hassan,Acceptable,shadow,False
+d10_shd_blr.jpg,LOCAL_D10,shd_blr,"shadow,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,shadow",False
+d10_tlt.jpg,LOCAL_D10,tlt,perspective,3072,4096,local_phone,train,hassan,Acceptable,perspective,False
+d10_tlt_blr.jpg,LOCAL_D10,tlt_blr,"perspective,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,perspective",False
+d10_top.jpg,LOCAL_D10,top,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d11_cln.jpg,LOCAL_D11,cln,none,3072,4096,local_phone,train,hassan,Acceptable,none,False
+d11_cln_blr.jpg,LOCAL_D11,cln_blr,blur,3072,4096,local_phone,train,hassan,Retake required,blur,False
+d11_crs.jpg,LOCAL_D11,crs,none,3072,4096,local_phone,train,hassan,Acceptable,crease,False
+d11_crs_blr.jpg,LOCAL_D11,crs_blr,blur,3072,4096,local_phone,train,hassan,Retake required,"blur,crease",False
+d11_fls.jpg,LOCAL_D11,fls,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d11_shd.jpg,LOCAL_D11,shd,shadow,3072,4096,local_phone,train,hassan,Acceptable,shadow,False
+d11_shd_blr.jpg,LOCAL_D11,shd_blr,"shadow,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,shadow",False
+d11_tlt.jpg,LOCAL_D11,tlt,perspective,3072,4096,local_phone,train,hassan,Acceptable,perspective,False
+d11_tlt_blr.jpg,LOCAL_D11,tlt_blr,"perspective,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,perspective",False
+d11_top.jpg,LOCAL_D11,top,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d12_cln.jpg,LOCAL_D12,cln,none,3072,4096,local_phone,test,hassan,Acceptable,none,False
+d12_cln_blr.jpg,LOCAL_D12,cln_blr,blur,3072,4096,local_phone,test,hassan,Retake required,blur,False
+d12_crs.jpg,LOCAL_D12,crs,none,3072,4096,local_phone,test,hassan,Acceptable,crease,False
+d12_crs_blr.jpg,LOCAL_D12,crs_blr,blur,3072,4096,local_phone,test,hassan,Retake required,"blur,crease",False
+d12_fls.jpg,LOCAL_D12,fls,glare,3072,4096,local_phone,test,hassan,Acceptable,glare,False
+d12_shd.jpg,LOCAL_D12,shd,shadow,3072,4096,local_phone,test,hassan,Acceptable,shadow,False
+d12_shd_blr.jpg,LOCAL_D12,shd_blr,"shadow,blur",3072,4096,local_phone,test,hassan,Retake required,"blur,shadow",False
+d12_tlt.jpg,LOCAL_D12,tlt,perspective,3072,4096,local_phone,test,hassan,Acceptable,perspective,False
+d12_tlt_blr.jpg,LOCAL_D12,tlt_blr,"perspective,blur",3072,4096,local_phone,test,hassan,Retake required,"blur,perspective",False
+d12_top.jpg,LOCAL_D12,top,glare,3072,4096,local_phone,test,hassan,Acceptable,glare,False
+d13_cln.jpg,LOCAL_D13,cln,none,3072,4096,local_phone,train,hassan,Acceptable,none,False
+d13_cln_blr.jpg,LOCAL_D13,cln_blr,blur,3072,4096,local_phone,train,hassan,Retake required,blur,False
+d13_crs.jpg,LOCAL_D13,crs,none,3072,4096,local_phone,train,hassan,Acceptable,crease,False
+d13_crs_blr.jpg,LOCAL_D13,crs_blr,blur,3072,4096,local_phone,train,hassan,Retake required,"blur,crease",False
+d13_fls.jpg,LOCAL_D13,fls,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d13_shd.jpg,LOCAL_D13,shd,shadow,3072,4096,local_phone,train,hassan,Acceptable,shadow,False
+d13_shd_blr.jpg,LOCAL_D13,shd_blr,"shadow,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,shadow",False
+d13_tlt.jpg,LOCAL_D13,tlt,perspective,3072,4096,local_phone,train,hassan,Acceptable,perspective,False
+d13_tlt_blr.jpg,LOCAL_D13,tlt_blr,"perspective,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,perspective",False
+d13_top.jpg,LOCAL_D13,top,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d14_cln.jpg,LOCAL_D14,cln,none,3072,4096,local_phone,train,hassan,Acceptable,none,False
+d14_cln_blr.jpg,LOCAL_D14,cln_blr,blur,3072,4096,local_phone,train,hassan,Retake required,blur,False
+d14_crs.jpg,LOCAL_D14,crs,none,3072,4096,local_phone,train,hassan,Acceptable,crease,False
+d14_crs_blr.jpg,LOCAL_D14,crs_blr,blur,3072,4096,local_phone,train,hassan,Retake required,"blur,crease",False
+d14_fls.jpg,LOCAL_D14,fls,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d14_shd.jpg,LOCAL_D14,shd,shadow,3072,4096,local_phone,train,hassan,Acceptable,shadow,False
+d14_shd_blr.jpg,LOCAL_D14,shd_blr,"shadow,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,shadow",False
+d14_tlt.jpg,LOCAL_D14,tlt,perspective,3072,4096,local_phone,train,hassan,Acceptable,perspective,False
+d14_tlt_blr.jpg,LOCAL_D14,tlt_blr,"perspective,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,perspective",False
+d14_top.jpg,LOCAL_D14,top,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d15_cln.jpg,LOCAL_D15,cln,none,3072,4096,local_phone,train,hassan,Acceptable,none,False
+d15_cln_blr.jpg,LOCAL_D15,cln_blr,blur,3072,4096,local_phone,train,hassan,Retake required,blur,False
+d15_crs.jpg,LOCAL_D15,crs,none,3072,4096,local_phone,train,hassan,Acceptable,crease,False
+d15_crs_blr.jpg,LOCAL_D15,crs_blr,blur,3072,4096,local_phone,train,hassan,Retake required,"blur,crease",False
+d15_fls.jpg,LOCAL_D15,fls,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d15_shd.jpg,LOCAL_D15,shd,shadow,3072,4096,local_phone,train,hassan,Acceptable,shadow,False
+d15_shd_blr.jpg,LOCAL_D15,shd_blr,"shadow,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,shadow",False
+d15_tlt.jpg,LOCAL_D15,tlt,perspective,3072,4096,local_phone,train,hassan,Acceptable,perspective,False
+d15_tlt_blr.jpg,LOCAL_D15,tlt_blr,"perspective,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,perspective",False
+d15_top.jpg,LOCAL_D15,top,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d16_cln.jpg,LOCAL_D16,cln,none,3072,4096,local_phone,val,hassan,Acceptable,none,False
+d16_cln_blr.jpg,LOCAL_D16,cln_blr,blur,3072,4096,local_phone,val,hassan,Retake required,blur,False
+d16_crs.jpg,LOCAL_D16,crs,none,3072,4096,local_phone,val,hassan,Acceptable,crease,False
+d16_crs_blr.jpg,LOCAL_D16,crs_blr,blur,3072,4096,local_phone,val,hassan,Acceptable,"blur,crease",False
+d16_fls.jpg,LOCAL_D16,fls,glare,3072,4096,local_phone,val,hassan,Acceptable,glare,False
+d16_shd.jpg,LOCAL_D16,shd,shadow,3072,4096,local_phone,val,hassan,Acceptable,shadow,False
+d16_shd_blr.jpg,LOCAL_D16,shd_blr,"shadow,blur",3072,4096,local_phone,val,hassan,Retake required,"blur,shadow",False
+d16_tlt.jpg,LOCAL_D16,tlt,perspective,3072,4096,local_phone,val,hassan,Acceptable,perspective,False
+d16_tlt_blr.jpg,LOCAL_D16,tlt_blr,"perspective,blur",3072,4096,local_phone,val,hassan,Retake required,"blur,perspective",False
+d16_top.jpg,LOCAL_D16,top,glare,3072,4096,local_phone,val,hassan,Acceptable,glare,False
+d17_cln.jpg,LOCAL_D17,cln,none,3072,4096,local_phone,train,hassan,Acceptable,none,False
+d17_cln_blr.jpg,LOCAL_D17,cln_blr,blur,3072,4096,local_phone,train,hassan,Retake required,blur,False
+d17_crs.jpg,LOCAL_D17,crs,none,3072,4096,local_phone,train,hassan,Acceptable,crease,False
+d17_crs_blr.jpg,LOCAL_D17,crs_blr,blur,3072,4096,local_phone,train,hassan,Retake required,"blur,crease",False
+d17_fls.jpg,LOCAL_D17,fls,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d17_shd.jpg,LOCAL_D17,shd,shadow,3072,4096,local_phone,train,hassan,Acceptable,shadow,False
+d17_shd_blr.jpg,LOCAL_D17,shd_blr,"shadow,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,shadow",False
+d17_tlt.jpg,LOCAL_D17,tlt,perspective,3072,4096,local_phone,train,hassan,Acceptable,perspective,False
+d17_tlt_blr.jpg,LOCAL_D17,tlt_blr,"perspective,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,perspective",False
+d17_top.jpg,LOCAL_D17,top,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d18_cln.jpg,LOCAL_D18,cln,none,3072,4096,local_phone,test,hassan,Acceptable,none,False
+d18_cln_blr.jpg,LOCAL_D18,cln_blr,blur,3072,4096,local_phone,test,hassan,Retake required,blur,False
+d18_crs.jpg,LOCAL_D18,crs,none,3072,4096,local_phone,test,hassan,Acceptable,crease,False
+d18_crs_blr.jpg,LOCAL_D18,crs_blr,blur,3072,4096,local_phone,test,hassan,Retake required,"blur,crease",False
+d18_fls.jpg,LOCAL_D18,fls,glare,3072,4096,local_phone,test,hassan,Acceptable,glare,False
+d18_shd.jpg,LOCAL_D18,shd,shadow,3072,4096,local_phone,test,hassan,Acceptable,shadow,False
+d18_shd_blr.jpg,LOCAL_D18,shd_blr,"shadow,blur",3072,4096,local_phone,test,hassan,Retake required,"blur,shadow",False
+d18_tlt.jpg,LOCAL_D18,tlt,perspective,3072,4096,local_phone,test,hassan,Acceptable,perspective,False
+d18_tlt_blr.jpg,LOCAL_D18,tlt_blr,"perspective,blur",3072,4096,local_phone,test,hassan,Acceptable,"blur,perspective",False
+d18_top.jpg,LOCAL_D18,top,glare,3072,4096,local_phone,test,hassan,Retake required,glare,False
+d19_cln.jpg,LOCAL_D19,cln,none,3072,4096,local_phone,train,hassan,Acceptable,none,False
+d19_cln_blr.jpg,LOCAL_D19,cln_blr,blur,3072,4096,local_phone,train,hassan,Retake required,blur,False
+d19_crs.jpg,LOCAL_D19,crs,none,3072,4096,local_phone,train,hassan,Acceptable,crease,False
+d19_crs_blr.jpg,LOCAL_D19,crs_blr,blur,3072,4096,local_phone,train,hassan,Retake required,"blur,crease",False
+d19_fls.jpg,LOCAL_D19,fls,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d19_shd.jpg,LOCAL_D19,shd,shadow,3072,4096,local_phone,train,hassan,Acceptable,shadow,False
+d19_shd_blr.jpg,LOCAL_D19,shd_blr,"shadow,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,shadow",False
+d19_tlt.jpg,LOCAL_D19,tlt,perspective,3072,4096,local_phone,train,hassan,Acceptable,perspective,False
+d19_tlt_blr.jpg,LOCAL_D19,tlt_blr,"perspective,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,perspective",False
+d19_top.jpg,LOCAL_D19,top,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d20_cln.jpg,LOCAL_D20,cln,none,3072,4096,local_phone,train,hassan,Acceptable,none,False
+d20_cln_blr.jpg,LOCAL_D20,cln_blr,blur,3072,4096,local_phone,train,hassan,Retake required,blur,False
+d20_crs.jpg,LOCAL_D20,crs,none,3072,4096,local_phone,train,hassan,Acceptable,crease,False
+d20_crs_blr.jpg,LOCAL_D20,crs_blr,blur,3072,4096,local_phone,train,hassan,Retake required,"blur,crease",False
+d20_fls.jpg,LOCAL_D20,fls,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
+d20_shd.jpg,LOCAL_D20,shd,shadow,3072,4096,local_phone,train,hassan,Acceptable,shadow,False
+d20_shd_blr.jpg,LOCAL_D20,shd_blr,"shadow,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,shadow",False
+d20_tlt.jpg,LOCAL_D20,tlt,perspective,3072,4096,local_phone,train,hassan,Acceptable,perspective,False
+d20_tlt_blr.jpg,LOCAL_D20,tlt_blr,"perspective,blur",3072,4096,local_phone,train,hassan,Retake required,"blur,perspective",False
+d20_top.jpg,LOCAL_D20,top,glare,3072,4096,local_phone,train,hassan,Acceptable,glare,False
